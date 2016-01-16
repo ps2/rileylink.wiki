@@ -2,6 +2,11 @@
 
 This applies to boards made with a 26MHz crystal.  Any board made before Oct 6th, 2015 will have a 26MHz crystal unless it was upgraded. You can verify the crystal on your board if you want.  It's a silver rectangular part in the center of the board, and will have a 26.00 etched into the top. You'll probably need a strong light, and a magnifying glass to read it.  Upgraded boards have a crystal that has 24.00 on the top.
 
+Here are the new parts you will need:
+
+  * (two of these) CAP CER 12PF 50V NP0 0402 (Digikey part # 490-5924-1-ND)
+  * (one of these) CRYSTAL 24.0000MHZ 8PF SMD (Digikey part # 644-1052-1-ND)
+  
 To replace the crystal with a rework station that has a pre-heater, I perform the following steps:
 
 1. Warm the board to 150°C using the pre-heater.
