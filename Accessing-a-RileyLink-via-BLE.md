@@ -17,7 +17,7 @@ To issue a command, you must write to the Data attribute.  The format of bytes y
 
 ## Receiving a command response:
 
-You should subscribe to notifications on the Response Count attribute.  Do not rely on response count incrementing (it loops), but just its notifications as a signal that a response is waiting.  When you receive a notification, you can perform a read on the Data attribute.  You should buffer data received in this manner, and append it to any data you have previously received.  Responses can then be parsed out from this data by searching for null characters ('\0') that will mark the end of each response.
+You should subscribe to notifications on the Response Count attribute.  Do not rely on response count incrementing (it loops), but just use its notifications as a signal that a response is waiting.  When you receive a notification, you can perform a read on the Data attribute.  You should buffer data received in this manner, and append it to any data you have previously received.  Responses can then be parsed out from this data by searching for null characters ('\0') that will mark the end of each response.
 
 ## Error codes:
 
