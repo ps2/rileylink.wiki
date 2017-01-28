@@ -13,7 +13,7 @@ Communication with a RL is done by issuing commands and waiting for responses.
 To issue a command, you must write to the Data attribute.  The format of bytes you need to write is as follows:
 * 0 - the first byte is the total size of the data to be written, minus 1 (this byte)
 * 1 - this byte holds the command, which is one of these: [Command Types](https://github.com/ps2/subg_rfspy/blob/master/commands.c#L13-L20)
-* params - remaining bytes are command dependent.  Some commands have no params, in which case only the two above bytes need to be written to the Data attribute.  See [commands.c](https://github.com/ps2/subg_rfspy/blob/master/commands.c]) to see what is expected.
+* params - remaining bytes are command dependent.  Some commands have no params, in which case only the two above bytes need to be written to the Data attribute.  See [commands.c](https://github.com/ps2/subg_rfspy/blob/master/commands.c) to see what is expected.
 
 ## Receiving a command response:
 
