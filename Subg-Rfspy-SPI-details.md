@@ -16,3 +16,9 @@ The ensuing data transfer will be the max of the master's data size and the slav
 
 [[data_xfer.png]]
 [[data_xfer2.png]]
+
+## Overview
+
+The overview of the whole the transfer looks like this, which gives an idea of the timing. The data transfer is split up into two parts, but that is not necessary, and the whole 15 bytes could have been transferred continuosly.
+
+[[overview.png]]
