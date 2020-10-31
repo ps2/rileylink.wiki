@@ -15,3 +15,4 @@ SPI master initiates a size transfer; the first byte of MOSI a token of 0x99, fo
 The ensuing data transfer will be the max of the master's data size and the slave's data size:
 
 [[data_xfer.png]]
+[[data_xfer2.png]]
